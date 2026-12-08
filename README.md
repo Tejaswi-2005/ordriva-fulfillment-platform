@@ -136,7 +136,7 @@ Sensitive environment variables and credentials are excluded from version contro
 
 **Tejaswi Kunche**
 
-B.Tech Computer Science & Engineering — Artificial Intelligence & Machine Learning
+B.Tech in Computer Science & Engineering — Artificial Intelligence & Machine Learning
 
 GitHub: [Tejaswi-2005](https://github.com/Tejaswi-2005)
 
